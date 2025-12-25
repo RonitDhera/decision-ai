@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 Decision AI - No More "It Depends"
 
-## Getting Started
+AI that's forced to make decisions - No more diplomatic answers!
 
-First, run the development server:
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](https://decision-ai-two.vercel.app)
+[![Built with Next.js](https://img.shields.io/badge/Built%20with-Next.js-black)](https://nextjs.org)
+[![AI Powered](https://img.shields.io/badge/AI%20Powered-Groq-orange)](https://groq.com)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🎯 Live Demo
+👉 **https://decision-ai-two.vercel.app**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Why This Exists?
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Tired of AI assistants saying "it depends" or "both are good"? 
+**Decision AI** solves this by forcing the AI to:
+- ✅ Choose ONLY ONE option (never multiple)
+- ❌ Never say "it depends" or be diplomatic  
+- 📋 Explain why it chose that option
+- 🚫 Show rejected options with reasons
+- 🔄 Tell what would change the decision
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Built In Just 3 hours
 
-## Learn More
+| Day | What Was Built |
+|-----|----------------|
+| Day 1 | Next.js setup + OpenAI integration |
+| Day 2 | "Force decision" logic + UI/UX |
+| Day 3 | Deployment + Groq migration |
 
-To learn more about Next.js, take a look at the following resources:
+## 🛠️ Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Frontend:** Next.js 14 (App Router) + TypeScript + Tailwind CSS
+- **AI Backend:** Groq API (Llama 3 model) - 100% FREE tier
+- **Hosting:** Vercel (Serverless deployment)
+- **Styling:** Tailwind CSS + Custom components
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🎮 How It Works
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **User** asks a decision question (e.g., "Should I learn React or Vue?")
+2. **AI** is forced through system prompts to choose ONE option only
+3. **Response format** is strictly enforced:
